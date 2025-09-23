@@ -1,8 +1,18 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Matheus
+ * Created on: Sep 2025
+ * This program Shows the temperature 
 */
 
-basic.showString('Hello, World!')
+let currentTemp: number = input.temperature()
+
+basic.clearScreen()
+basic.showIcon(IconNames.Happy)
+
+// Shows real life temperature
+
+input.onButtonPressed(Button.A, function () {
+    currentTemp = input.temperature()
+    basic.showString('The temperature is:' + (currentTemp).toString() + 'C')
+})
